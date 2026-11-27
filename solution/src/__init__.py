@@ -1,0 +1,1 @@
+"""Paket der Musterlösung."""
